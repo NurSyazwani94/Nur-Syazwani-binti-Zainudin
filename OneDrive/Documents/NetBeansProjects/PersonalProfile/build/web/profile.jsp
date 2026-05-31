@@ -4,47 +4,59 @@
 <html>
 <head>
 
-<title>Profile Information</title>
+<title>My Profile</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
 
 <style>
 
 body{
-    font-family:Arial;
-    background:#f4f4f4;
+    font-family:'Poppins',sans-serif;
+    background:#f4f6f9;
+    padding:30px;
 }
 
 .card{
-    width:600px;
+    max-width:600px;
     margin:auto;
     background:white;
-    padding:20px;
-    border-radius:10px;
+    padding:25px;
+    border-radius:15px;
+    box-shadow:0 8px 20px rgba(0,0,0,0.2);
 }
 
 h2{
-    color:blue;
+    color:#2575fc;
+    text-align:center;
+    margin-bottom:20px;
+}
+
+p{
+    margin:12px 0;
+    font-size:16px;
+}
+
+span{
+    font-weight:bold;
+    color:#2575fc;
 }
 
 </style>
 
 </head>
+
 <body>
 
 <div class="card">
 
-<h2>Personal Profile</h2>
+<h2>Student Profile</h2>
 
-<p><b>Name:</b> ${name}</p>
-
-<p><b>Student ID:</b> ${studentId}</p>
-
-<p><b>Program:</b> ${program}</p>
-
-<p><b>Email:</b> ${email}</p>
-
-<p><b>Hobbies:</b> ${hobbies}</p>
-
-<p><b>Self Introduction:</b> ${intro}</p>
+<p><span>Name:</span> ${name}</p>
+<p><span>Student ID:</span> ${studentId}</p>
+<p><span>Program:</span> ${program}</p>
+<p><span>Email:</span> ${email}</p>
+<p><span>Hobbies:</span> ${hobbies}</p>
+<p><span>Introduction:</span> ${intro}</p>
 
 </div>
 

@@ -1,35 +1,140 @@
 <!DOCTYPE html>
 <html>
 <head>
-    <title>Personal Profile</title>
+<meta charset="UTF-8">
+<title>Personal Profile Form</title>
+
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    background:linear-gradient(135deg,#6a11cb,#2575fc);
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    padding:20px;
+}
+
+.container{
+    background:white;
+    width:100%;
+    max-width:600px;
+    padding:30px;
+    border-radius:15px;
+    box-shadow:0 8px 20px rgba(0,0,0,0.2);
+}
+
+h2{
+    text-align:center;
+    color:#2575fc;
+    margin-bottom:20px;
+}
+
+label{
+    display:block;
+    margin-top:10px;
+    font-weight:600;
+}
+
+input, textarea{
+    width:100%;
+    padding:12px;
+    margin-top:5px;
+    border:1px solid #ccc;
+    border-radius:8px;
+}
+
+input:focus,
+textarea:focus{
+    border-color:#2575fc;
+    outline:none;
+}
+
+button{
+    width:100%;
+    margin-top:20px;
+    padding:12px;
+    background:#2575fc;
+    color:white;
+    border:none;
+    border-radius:8px;
+    font-size:16px;
+    cursor:pointer;
+}
+
+button:hover{
+    background:#1b5fd6;
+}
+
+.icon{
+    color:#2575fc;
+    margin-right:8px;
+}
+
+
+@media(max-width:600px){
+
+.container{
+    padding:20px;
+}
+
+h2{
+    font-size:22px;
+}
+
+}
+
+</style>
+
 </head>
+
 <body>
 
-<h2>Personal Profile Form</h2>
+<div class="container">
+
+<h2><i class="fa-solid fa-user"></i> Personal Profile Form</h2>
 
 <form action="ProfileServlet" method="post">
 
-    Name:
-    <input type="text" name="name"><br><br>
+<label><i class="fa-solid fa-user icon"></i>Name</label>
+<input type="text" name="name" required>
 
-    Student ID:
-    <input type="text" name="studentId"><br><br>
+<label><i class="fa-solid fa-id-card icon"></i>Student ID</label>
+<input type="text" name="studentId" required>
 
-    Program:
-    <input type="text" name="program"><br><br>
+<label><i class="fa-solid fa-graduation-cap icon"></i>Program</label>
+<input type="text" name="program" required>
 
-    Email:
-    <input type="email" name="email"><br><br>
+<label><i class="fa-solid fa-envelope icon"></i>Email</label>
+<input type="email" name="email" required>
 
-    Hobbies:
-    <input type="text" name="hobbies"><br><br>
+<label><i class="fa-solid fa-heart icon"></i>Hobbies</label>
+<input type="text" name="hobbies">
 
-    Self Introduction:
-    <textarea name="intro"></textarea><br><br>
+<label><i class="fa-solid fa-pen icon"></i>Self Introduction</label>
+<textarea name="intro" rows="4"></textarea>
 
-    <input type="submit" value="Submit">
+<button type="submit">
+    <i class="fa-solid fa-paper-plane"></i> Submit
+</button>
 
 </form>
+
+</div>
 
 </body>
 </html>
